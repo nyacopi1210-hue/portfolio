@@ -79,3 +79,5 @@ Route 53で独自ドメインからALBへの名前解決を行い、ACMで発行
 - ~~通信：HTTP → ACMを利用してHTTPS化する。~~
 　→対応済み：HTTP→ACMを利用してHTTPS化を実施。
 - 構築方法：手動 → TerraformでIaC化し、再現性を高める。
+- ※ 現在、上記の改善点を踏まえ、TerraformによるIaC化に取り組んでいます。
+ [Terraform版ポートフォリオはこちら](https://github.com/nyacopi1210-hue/aws-terraform-portfolio)（作成中）
